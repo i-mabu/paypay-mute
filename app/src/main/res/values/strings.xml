@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PayPay消音</string>
+    <string name="accessibility_description">PayPayが前面に表示されたことを検出するために使います。画面の内容は読み取りません。</string>
+</resources>
